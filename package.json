@@ -9,7 +9,10 @@
     "check-types": "turbo run check-types"
   },
   "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "postcss": "^8.5.34",
     "prettier": "3.9.6",
+    "tailwindcss": "^4.3.5",
     "turbo": "^2.11.13",
     "typescript": "7.0.2"
   },
